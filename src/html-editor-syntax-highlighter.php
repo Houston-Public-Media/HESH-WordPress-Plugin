@@ -348,7 +348,6 @@ class Wp_Html_Editor_Syntax_Highlighter {
 			<label>
 				<input 
 					type="radio" 
-					id="<?php echo $id; ?>" 
 					name="<?php echo $id; ?>"
 					value="<?php echo $option; ?>"
 					class="CodeMirror-settings__option"
